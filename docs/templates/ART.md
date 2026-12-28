@@ -1,19 +1,29 @@
-# 项目美术任务单
+# Artwork brief
 
-将代码块复制到项目的设计记录，把每一格换成可见、可检查的内容。需要新的背景时，可把填好的“场景”和“构图”两段用作无字底图的绘图说明。
+Projects can keep their current identity or explore a new style. The ukiyo-e scenes, seals and three icon sizes in the [artwork collection](../ARTWORK.md) are options for project use.
 
-```markdown
-## {{项目展示名}} · {{素材短名}}
+A listing on the Pory Atlas profile needs one **standard SVG badge in the shared style**, displayed at **52 × 52 px**. You can keep this badge in the profile repository and continue using the project’s original logo everywhere else. Detailed and compact variants and project banners are optional.
 
-- **用途**　{{谁在什么情况下完成什么操作}}
-- **识别点**　{{最能代表这个项目的物件、动作或地点}}
-- **场景**　{{时间、地点、光源、谁在看什么、道具如何被使用}}
-- **构图**　3:1 横幅。左侧约一半留出干净的文字区，右侧画{{主体及与地面的接触点}}。背景用{{远景}}，前景用{{引导视线的物件}}。底图不含字标和印章。
-- **笔触与色彩**　和纸纹理、靛蓝剪影、稀疏刻线、纸色留白。局部色选{{与场景有关的颜色}}。避免{{容易与其他项目混淆的元素}}。
-- **排字**　{{准确的项目名}}，{{靛蓝或纸色}}，末尾朱印采用{{简化符号}}。
-- **圆章**　详稿保留{{场景}}，52 px 保留{{动作和道具}}，16 px 仅保留{{轮廓和识别点}}。
-- **交付**　{{源文件、无字底图、图标、成品和素材记录的相对路径}}
-- **对照**　{{手机和桌面尺寸下发现的问题，最终取舍}}
-```
+Copy the relevant fields into a design note. For a profile badge alone, focus on the purpose, identifying feature, badge, files and review. See the [profile guide](../PROJECT_GUIDE.md) and [credits template](docs/credits.md).
 
-以 Sheba 为例，要画出模型、插件和技能从不同编程助手汇到一处。左上留出深靛色夜空，远处露出小镇和宝可梦中心的红屋顶。右侧的小卡比兽坐在传送台上，一手抱着终端，一手把朱红齿轮送到嘴边。三道青光从不同方向汇向台面，每道光上各画一枚圆形徽记，分别用立方体、拼图和闪电。朱印画终端提示符。
+````markdown
+## {{Project name}} · {{Asset key}}
+
+- **Purpose** — {{Who uses this project, in what situation, and to do what?}}
+- **Identifying feature** — {{A distinctive object, action, silhouette or place.}}
+- **Profile badge** — {{Adapt that feature to the shared circular badge. Which details remain clear at 52 px?}}
+- **Project artwork** — {{Choose a style that suits the project and describe how it relates to the existing identity.}}
+- **Scene** — {{Time, place, light, gaze, action and use of props.}}
+- **Composition** — {{Aspect ratio, space for text, subject, foreground, background and points of contact.}}
+- **Color and texture** — {{Palette, linework and details that distinguish this project.}}
+- **Lettering** — {{Exact project name, contrast and any mark or seal.}}
+- **Files** — {{Paths to the editable source, background, exports and credits.}}
+- **Review** — {{Check light and dark backgrounds at actual display sizes. Record the chosen artwork, export dimensions and trade-offs.}}
+- **Desktop use** — {{Check the header, window, tray, installer and uninstaller as applicable. Record shared assets, platform layers, build results, native tests and gaps.}}
+````
+
+## Example from the shared collection
+
+Sheba brings together models, plugins and skills from several coding assistants. Its optional 3:1 banner leaves the indigo sky on the left clear for the name. On the right, Munchlax sits on a platform, holding a terminal and lifting a red gear toward its mouth. Three beams carry a cube, a puzzle piece and a lightning bolt toward the platform. A terminal prompt forms the seal.
+
+The 52 px badge keeps the face, terminal and gear. The optional compact version keeps the ears and smile. The platform stays in the banner.

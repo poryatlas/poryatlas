@@ -1,100 +1,125 @@
-# Pory Atlas 项目维护指南
+# Maintaining Pory Atlas projects
 
-这份指南给准备新增项目、接手仓库或更新美术的人。先看[现有项目图录](ARTWORK.md)，再从下表选入口。约定适用于这个主页和后续新项目。已有项目可以保留自己的代码结构和默认语言。
+**English** · [简体中文](PROJECT_GUIDE.zh-CN.md)
 
-| 要做的事 | 从这里开始 |
+The profile and project repositories use English first and Simplified Chinese second. Projects choose their own visual identity. To join the profile, a project needs just one 52 px emblem that matches the [existing series](ARTWORK.md).
+
+| Task | Start here |
 | --- | --- |
-| 给新工具建仓库 | [中文 README](templates/README.md) · [English README](templates/README.en.md) · [设计说明](templates/docs/DESIGN.md) · [素材记录](templates/docs/credits.md) |
-| 把已有仓库加到主页 | [收录步骤](#收录步骤) · [可复制的中英文条目](#主页条目) |
-| 画新图标或横幅 | [美术约定](#美术约定) · [设计任务单](templates/ART.md) |
-| 合入前检查 | [自动检查和人工验收](#自动检查和人工验收) |
+| Start a project | [Required documents](PROJECT_STRUCTURE.md#required-documents) · [Generate drafts](PROJECT_STRUCTURE.md#start-from-the-templates) · [Optional documents](PROJECT_STRUCTURE.md#when-to-add-documents) |
+| Maintain a project | [Change checklist](PROJECT_STRUCTURE.md#change-checklist) · [Project checks](#check-a-project) |
+| List a repository | [Listing steps](#add-a-project) · [Example entry](#profile-entry) |
+| Design artwork | [Profile requirements and suggestions](#artwork) · [Art brief](templates/ART.md) |
+| Review a change | [Checks](#checks) |
 
-## 收录步骤
+## Add a project
 
-1. **选定项目。** 主页放当前愿意推荐、能从公开入口了解用途的仓库。确认未登录也能打开链接，私有仓库、内部名称和未公开截图留在各自的工作区。实验项目可以收录，在项目 README 说明成熟度和限制。
-2. **定下三个名字。** 项目展示名、仓库路径、素材文件名可以不同。以 `Azalea.nvim` 为例，仓库是 `poryatlas/azalea.nvim`，素材沿用短名 `azalea`。素材短名用小写英文字母、数字和连字符，先查是否重名。
-3. **先写用途，再选场景。** 找到项目独有的一件事、一个可辨认的物件和一个地点。把三项写入[设计任务单](templates/ART.md)。换上另一个项目名依然说得通的构图，需要再找一个更具体的细节。
-4. **放置素材。** 主页将标准图标存为 `assets/<key>.svg`，将项目横幅存为 `assets/banners/<key>.png`，用同一个短名。详稿和精简稿分别存入 `assets/icons/detail/` 和 `assets/icons/micro/`。将项目加入[图录](ARTWORK.md)，记录辨认特征和用色。主页列表只加载图标。各项目采纳时把横幅复制进自己的仓库，沿用本项目的相对路径。
-5. **更新双语条目。** 在 [README.md](../README.md) 和 [README.en.md](../README.en.md) 的相同位置插入项目。把用途相近的项目排在一起。先看清项目和用途，再去仓库读安装细节。
-6. **检查后再发布。** 运行本地脚本，查看深浅主题和小屏实际效果。维护状态变化时同步两个语言版本。项目改名先改展示名、链接与替代文字，素材没改名就保留短名。撤下条目前检查图录和其他页面是否仍引用素材。
+1. **Choose a public repository.** Confirm that a signed-out reader can understand its purpose. Keep private names and screenshots out of the profile. Experimental projects can describe maturity and limits in their own README.
+2. **Choose a display name, repository path and asset key.** For example, `Azalea.nvim` uses `poryatlas/azalea.nvim` and the key `azalea`. Pick an unused key made of lowercase letters and digits with single hyphens between words.
+3. **Pick one recognizable feature.** Look for a shape, object or action associated with the tool or its existing logo. If designing a background, the [art brief](templates/ART.md) can help place it in a scene.
+4. **Make the profile emblem.** Save a standard SVG as `assets/<key>.svg`. Record the defining feature and source in the [catalog](ARTWORK.md). If supplied, put detailed and micro variants under `assets/icons/detail/<key>.svg` and `assets/icons/micro/<key>.svg`. Optional banners go in `assets/banners/<key>.png`. Link only the files provided.
+5. **Add both entries.** Use the same position in [README.md](../README.md) and [README.zh-CN.md](../README.zh-CN.md). Group related projects together. Keep installation details in the project repository.
+6. **Verify before publishing.** Run the checks below and review both themes at small widths. Keep status changes in sync. On rename, update labels, links and alt text, retaining the asset key where possible. Before removing assets, check the catalog and other references.
 
-## 项目组织
+## Repository layout
 
-主页负责项目索引、成品和共用约定。各项目自己维护功能事实、安装步骤、源码、测试和发布记录。下面是新仓库的推荐起点，只保留用得上的目录。
+The profile maintains the index, shared artwork and guidelines. Each repository documents its behavior, installation, code, tests and releases.
 
-```text
-项目根目录/
-├── README.md                  默认语言的使用入口
-├── README.en.md               对应的英文入口
-├── docs/
-│   ├── DESIGN.md              目标、边界、核心流程和取舍
-│   ├── credits.md             素材来源、授权范围与改绘记录
-│   └── assets/
-│       ├── banner.png         项目单独使用的 3:1 横幅
-│       └── icon.svg           标准图标
-├── 原生源码目录/               按语言生态选 src、cmd、lua 等
-└── 测试与样例/                 跟随项目测试工具的约定
-```
+- **New projects.** See the [repository layout](PROJECT_STRUCTURE.md) for the README pair, contribution guide, reporting policy, design, roadmap and PR template. Start with requirements and acceptance criteria in the design. Split out a PRD when the scope grows. Include the full license when chosen.
+- **Existing projects.** Keep the directory structure, asset formats and collaboration rules. Use `README.md` for English and `README.zh-CN.md` for Simplified Chinese. Follow the [change checklist](PROJECT_STRUCTURE.md#change-checklist). Put the smallest example or a direct link near the top. Align prerequisites, sign-in requirements, options, versions and limitations. Explain backup and recovery before persistent changes.
+- **Artwork records.** Keep applicable editable files, unlettered backgrounds, sources and export instructions. For generated layers, record prompts, references and manual edits. Leave scratch files and caches out of the repository. Credit one icon in the README pair or design document. Use the [credits template](templates/docs/credits.md) for larger collections.
 
-- 新项目默认提供简体中文和英文入口。已有仓库以英文为主时可继续使用 `README.md` 和 `README.zh-CN.md`，在首屏互链。命令、默认值、限制和版本范围要一致。译文用各自语言自然表达。
-- README 首屏放项目名、一句用途和能跑通的最短示例。示例写清前提、预期结果，涉及持久修改时给出恢复方法。图形应用写真实的菜单和按钮。个人目录、主机名、令牌和非公开地址不进示例。
-- 用项目当前行为写使用说明。设想和计划另列，标明状态。设计说明记录为什么做、约束和如何复验。涉及配置、迁移、故障排查或发布流程时，再按实际需要拆文档并从 README 链接。
-- 对外行为、命令或参数变化，在同一次改动里更新相应测试和双语说明。代码许可和图片来源分开写。缺少依据的许可、兼容性或性能结论不要填进模板。
-- 源稿与成品分开。源稿至少留一份可编辑文件、底图、署名和导出步骤。图像工具参与时记录最终提示词、参考来源和后续手改。临时草图、生成缓存与调试截图留在工作目录。
+## Profile entry
 
-## 主页条目
+Give each entry a name, primary language and one line about what it does. Distinguish similar tools with specific wording, such as per-app proxy settings versus per-session routing. Keep character dialogue and artwork lore out of the description.
 
-每项保留名称、主要语言和一行具体用途。当前主页省略自我介绍和角色台词。优先用能区分相近项目的词，例如“为桌面应用单独设置代理”和“按 SSH 会话选择网络出口”。项目说明不承担解释图中彩蛋的任务。
-
-以下是现有条目。复制时替换两处仓库链接、素材短名、两处展示名、语言和说明。各段之间留一行空白。仓库路径大小写按项目实际拼写。
+Replace both repository links, both occurrences of the name, the asset key, language and description. Preserve the repository's capitalization and leave a blank line between paragraphs.
 
 ```html
 <p>
   <a href="https://github.com/poryatlas/azalea.nvim"><img align="left" width="52" height="52" src="assets/azalea.svg" alt="Azalea.nvim"></a>
   <strong><a href="https://github.com/poryatlas/azalea.nvim">Azalea.nvim</a></strong> &nbsp; <code>Lua</code><br>
-  面向远程开发的 Neovim 配置
+  A Neovim setup for remote development
 </p>
 ```
 
-英文条目结构相同，末行换成 `A Neovim setup for remote development`。两种语言的项目顺序、链接和图标保持一致。
+Use the same markup for the Chinese entry, replacing the description with `面向远程开发的 Neovim 配置`. Keep the order, links and icons identical.
 
-## 美术约定
+## Artwork
 
-**先分清项目，再画同一套画。** 用相同的版画线条、纸色、靛蓝阴影、字标和朱印维持家族感。每个项目有自己的地点、动作和光源。海浪是乘龙的航线，圆环是 Hoopa 的出入口。其他项目从自身用途重新选景。
+| Where the art appears | What applies |
+| --- | --- |
+| Project repositories, apps and releases | Keep the current branding or explore a new style suited to the project. The ukiyo-e treatment, silhouettes, circular emblems, red seals and palette below are suggestions |
+| Personal profile listing | Every entry needs one standard SVG emblem that matches the series. It can coexist with a different project logo |
+| Additional catalog artwork | Detailed and micro icons and a project banner are independently optional |
 
-### 图标
+For example, a pixel-art app can keep its logo and banner. To list it, adapt its distinctive silhouette into a profile emblem. Credit the sources and record usage terms regardless of the style.
 
-| 显示尺寸 | 采用画稿 | 留下什么 |
+### Profile emblem
+
+At 52 px, match the series with a paper-colored ground, indigo silhouettes, a fine rim and restrained woodcut lines. Use vermilion and local accents where they help identify the subject.
+
+- Use a transparent square SVG with `viewBox="0 0 256 256"`. Center the circle at (128, 128) with an outer radius near 121. Leave the corners transparent. Compare against [Sheba](../assets/sheba.svg) and give ears, eyes, horns and handheld objects room inside the rim.
+- Compare at 52 px on light and dark backgrounds. If making a small variant, test at 24 and 16 px. Sheba shows a terminal and gear at 52 px. Ears, eyes and tiny teeth can carry the design at 16 px.
+- Export a self-contained SVG with a title like `<title>Sheba · Munchlax</title>`. Use paths, grouped elements and local gradients. Avoid scripts, external images and local font dependencies.
+
+### Choosing variants for a project
+
+If using these emblems, choose by rendered width, then export at the required pixel density. A 72 px image may use an existing 512 or 1024 px PNG. Compare the variants available.
+
+| Rendered width | Start with | What to look for |
 | --- | --- | --- |
-| 16–32 px | 精简稿 | 外轮廓和一个识别点。减掉小字、背景和密集刻线 |
-| 约 48–64 px | 标准稿 | 主体与标志物的关系。主页用 52 px |
-| 约 80 px 及以上 | 详稿 | 可补近景、材质和少量远景。先看实际显示再决定 |
+| 16–32 px | Micro | Keep the outline and one identifying feature. Drop small lettering and dense lines |
+| 33–47 px | Compare micro and standard | Check gaps around eyes and objects. LapraShift's 36 px header should show the ear and neck |
+| 48–64 px | Standard | Check the action and props. Compare the profile emblems at 52 px |
+| 65–79 px | Compare standard and detailed | Inspect fine lines in both themes. At 72 px Sheba's terminal reads well in the standard version. Devon.nvim's roof and red eye remain clear in the detailed version |
+| 80 px and up | Detailed | Consider texture and distant scenery. Review edges at actual size |
 
-- 用正方形透明画布，SVG 的 `viewBox` 为 `0 0 256 256`，圆心在 (128, 128)，外沿半径约 121。纸色衬底，深色细圈，圆外透明。以[标准稿](../assets/sheba.svg)为基准对齐。关键部位如角、耳、眼和手持物应与边框留出可见空隙。
-- 优先检查 52 px，然后做 24 和 16 px。把图缩到实际尺寸，先认轮廓，再读动作。小卡比兽在 52 px 能看出抱着终端、举着齿轮，16 px 只留尖耳、眼睛和下牙。高倍屏按显示尺寸选画稿，再按像素倍率导出。
-- 输出自包含 SVG，加入 `<title>展示名 · 画面</title>`。用路径和本地渐变，避免脚本、外部图片和依赖本机字体的文字。画稿中保留分组，便于调整比例。
+Record the source, export size, rendered width and rationale. For a shared emblem include the source commit and variant. Before replacing an original at the same path, pin its attribution to a commit containing the original. Fixed vermilion motifs such as LapraShift's sun and cap are decorative. Give changing states their own labels or symbols.
 
-### 横幅
+For desktop apps, check headers, windows, trays, system icons, installers and uninstallers where applicable. High-density layers with the same pixel count can serve different logical sizes. Record ICO or ICNS decoding, resource compilation and native testing separately. Historical mockups can retain their original artwork with a version label.
 
-1. 使用 **3:1** 画幅，当前成品为 **2172 × 724**。先画无字底图。主体放在右侧约 70%–80% 横向位置，左侧 6%–55% 保持相对安静。景物可以横跨底部，但别让屋檐、树枝或山峰切到文字。
-2. 左侧只排项目名和小方印。字标用厚实、略前倾的几何无衬线字形，首字左沿约 6%，基线约在画高 52%。朱印约占画高 9%，靠近名称末尾，换成该项目的简化符号。长名字整体等比缩小，保留大小写、空格与 `.nvim`。交付时把字形转成轮廓。
-3. 画面用木版画式的大块明暗和少量顺着形体走的刻线。基础色取深靛蓝 `#102F4B`、海蓝 `#427893`、灰蓝 `#92B4BD`、纸色 `#FFF1D5`、朱红 `#C34430`。可按地点加一组局部色，如草坡的青绿、传送台的浅青。深底用纸色字，浅底用靛蓝字。
-4. 主体、道具和环境要有动作关系。先确认眼睛看向哪、手里握什么、脚或坐姿落在哪。检查帽檐是否压住视线、尖耳是否碰框、手指是否穿过物件、阴影是否贴合落点。剪影边缘用细窄的受光面，避免整圈白描边。
-5. 主页用日景和月夜两张图，深色版可以换地点和同伴。单个项目默认一张自带底色的横幅即可。先保证最小显示宽度仍看清名称和主体，再加细节。
+### Banners
 
-## 自动检查和人工验收
+These suggestions are for projects that want the ukiyo-e treatment. Reuse print textures, paper, indigo shadows and seals. Give each project a distinct setting, action and light source. Waves suit Lapras's crossing. Hoopa's ring connects two places.
 
-在主页仓库根目录运行以下命令。仅用 Node.js 内置模块，不联网。
+1. The profile catalog uses **3:1** PNGs, currently **2172 × 724**. Projects may choose other proportions for their own banners. Start with unlettered artwork. Keep the subject around 70–80% across and leave the 6–55% area quiet enough for a title.
+2. Use a bold, slightly slanted sans serif on the left with a small vermilion seal. Start at about 6% of the width, with a baseline near 52% of the height. A seal about 9% of the height can carry a simplified project symbol. Preserve capitalization, spaces and suffixes such as `.nvim`. Outline the finished lettering.
+3. Use broad light and shadow with a few lines following the form. Try indigo `#102F4B`, sea blue `#427893`, blue gray `#92B4BD`, paper `#FFF1D5` and vermilion `#C34430`. Add a local color such as grass green. Use light lettering on dark grounds or indigo on paper.
+4. Check the subject's gaze, hands, props, posture and contact shadows. Watch for brims covering eyes, ears touching the frame or fingers crossing objects. Catch light on the silhouette with a narrow edge.
+5. The profile uses separate day and night scenes. A single project banner can work in both themes. Check the name and subject at phone width before adding detail.
+
+## Checks
+
+Run these offline commands from the profile repository with Node.js. They use only built-in modules.
+
+### Check the profile
 
 ```sh
 node scripts/check-profile.mjs
+node --test scripts/*.test.mjs
 ```
 
-[检查脚本](../scripts/check-profile.mjs)读取两份主页中的项目段落，核对项目名、链接、图标、顺序、本地路径、52 px 显示尺寸和 3:1 PNG 文件头。项目按条目发现，无需维护固定数量。改变条目结构时同步调整脚本。
+The [profile check](../scripts/check-profile.mjs) compares names, links, order and 52 px dimensions. It checks standard SVG titles, canvases and external references, both profile banners and relative paths in maintenance documents. It validates extra SVGs and 3:1 catalog banners when present. Run the tests after editing templates, tools or entry markup.
 
-以下内容需人工核对，脚本无法判断。
+### Check a project
 
-- [ ] 在约 360 px 和 850 px 宽度下打开两种语言和深浅主题。标题与朱印无重叠，换行后文字仍跟随正确图标。
-- [ ] 逐个打开仓库入口，核对可见性、功能、主要语言、安装与恢复步骤。英文同步完成。
-- [ ] 把新图标与原有图标并排放到浅底和深底。按 16、24、52 px 查看。横幅在手机宽度下仍有独立辨认特征。
-- [ ] 检查相对路径、素材来源和实际可用范围，确认没有遗留模板占位符、个人机器路径、临时草稿或内部信息。
+```sh
+node scripts/check-project.mjs ../my-tool --docs
+node scripts/check-project.mjs ../Hoopa --docs --design docs/PRD.md
+node scripts/check-project.mjs ../sheba --icon assets/icon.svg --width 72 --source-ref faef3e520bc75c57fa13937e981eac817a015389
+```
+
+The [project checker](../scripts/check-project.mjs) reads a working tree without installing dependencies. Substitute the actual paths and source commit.
+
+- By default it checks the English and Chinese READMEs for text, language links, local paths and unfilled prompts. Use `--primary` and `--translation` for custom paths.
+- `--docs` includes the [required documents](PROJECT_STRUCTURE.md#required-documents), local links and full-line command placeholders. The roadmap may live at the root or under `docs/`. Use `--design` for an existing equivalent, such as Hoopa's `docs/PRD.md` or LapraShift's `docs/architecture.md`.
+- Optionally use `--icon` for an adopted SVG or square PNG shown in both READMEs. `--width` checks the declared HTML width. Review app icons and banners separately.
+- `--source-ref` looks for a link to the artwork or catalog at a specific profile commit in the READMEs, design or `docs/credits.md`. Compare the actual artwork separately.
+
+### Manual review
+
+- [ ] Open both languages in both themes at about 360 and 850 px. Check wordmarks, seals, wrapping and icon alignment.
+- [ ] Open each public repository. Verify purpose, primary language, installation and recovery. Check section anchors and translation accuracy.
+- [ ] Compare the new profile emblem at 52 px with the rest on light and dark grounds. Confirm style, recognizability and transparent edges. Review any other supplied variants at their intended sizes.
+- [ ] Check attribution and usage terms. Remove leftover prompts, personal paths, scratch files and private data.

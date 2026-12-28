@@ -1,60 +1,62 @@
-# Pory Atlas 美术图录
+# Pory Atlas artwork
 
-[回到项目指南](PROJECT_GUIDE.md) · [主页](../README.md) · [新图设计任务单](templates/ART.md)
+**English** · [简体中文](ARTWORK.zh-CN.md)
 
-每行圆章从左到右展示详稿、主页用的标准稿和小尺寸精简稿。点击图标查看 SVG，横幅链接指向 2172 × 724 PNG。项目仓库可以单独采纳这些版本。
+[Project guide](PROJECT_GUIDE.md) · [Profile](../README.md) · [Art brief](templates/ART.md)
 
-## 个人主页
+Each profile entry needs one matching 52 px emblem. Projects can keep their own logos and explore new styles. The five examples below show detailed, standard and micro emblems from left to right. Detailed and micro variants and the 2172 × 724 project banners are optional. Click any image for the full artwork.
 
-[![日景。小镇外，赤红坐在草坡上向多边兽托起精灵球。](../assets/day.png)](../assets/day.png)
-[![月夜。迦勒底的观景窗前，玛修抱着芙芙，远处是雪山与观测站。](../assets/night.png)](../assets/night.png)
+## Personal profile
 
-两幅都在左侧排字，使用同一枚星与浪的朱印。日景用草坡和树荫表现旅途中的停顿，月夜用窗台和灯光表现室内的安静。赤红的帽檐留出看向球的空间，玛修的双手托住芙芙。小屏时先看动作是否连贯，再看配件。
+[![By day, Red holds out a Poké Ball to Porygon on a grassy hillside outside town.](../assets/day.png)](../assets/day.png)
+[![At night, Mash cradles Fou by a window overlooking snowy peaks and an observation station.](../assets/night.png)](../assets/night.png)
+
+Both scenes use lettering on the left and the same star-and-wave seal. Grass and shade suggest a pause on a journey. The window and lamps give the night scene a quieter setting. Red's cap leaves a clear line of sight to the ball. Both of Mash's hands support Fou. Review the gesture first at phone width.
 
 ## [LapraShift](https://github.com/poryatlas/laprashift)
 
-<a href="../assets/icons/detail/lapra.svg"><img src="../assets/icons/detail/lapra.svg" width="112" height="112" alt="LapraShift 详稿"></a> &nbsp; <a href="../assets/lapra.svg"><img src="../assets/lapra.svg" width="52" height="52" alt="LapraShift 标准稿"></a> &nbsp; <a href="../assets/icons/micro/lapra.svg"><img src="../assets/icons/micro/lapra.svg" width="24" height="24" alt="LapraShift 精简稿"></a>
+<a href="../assets/icons/detail/lapra.svg"><img src="../assets/icons/detail/lapra.svg" width="112" height="112" alt="LapraShift detailed"></a> &nbsp; <a href="../assets/lapra.svg"><img src="../assets/lapra.svg" width="52" height="52" alt="LapraShift standard"></a> &nbsp; <a href="../assets/icons/micro/lapra.svg"><img src="../assets/icons/micro/lapra.svg" width="24" height="24" alt="LapraShift micro"></a>
 
-[![乘龙的卷耳与背上的训练家](../assets/banners/lapra.png)](../assets/banners/lapra.png)
+[![Lapras carrying a trainer across the water](../assets/banners/lapra.png)](../assets/banners/lapra.png)
 
-乘龙背着训练家渡海，低处的灯塔提示目的地。乘龙的侧脸沿用原图的深色剪影，靠额角、卷耳和长颈辨认。方印沿用星与浪。图标缩小时保留卷耳和一道浪。
+The lighthouse marks the destination. Lapras retains the silhouette of the original icon, recognizable by the horn, curled ear and long neck. The seal uses the star and wave. The smallest version keeps the curl and one wave.
 
 ## [Hoopa](https://github.com/poryatlas/Hoopa)
 
-<a href="../assets/icons/detail/hoopa.svg"><img src="../assets/icons/detail/hoopa.svg" width="112" height="112" alt="Hoopa 详稿"></a> &nbsp; <a href="../assets/hoopa.svg"><img src="../assets/hoopa.svg" width="52" height="52" alt="Hoopa 标准稿"></a> &nbsp; <a href="../assets/icons/micro/hoopa.svg"><img src="../assets/icons/micro/hoopa.svg" width="24" height="24" alt="Hoopa 精简稿"></a>
+<a href="../assets/icons/detail/hoopa.svg"><img src="../assets/icons/detail/hoopa.svg" width="112" height="112" alt="Hoopa detailed"></a> &nbsp; <a href="../assets/hoopa.svg"><img src="../assets/hoopa.svg" width="52" height="52" alt="Hoopa standard"></a> &nbsp; <a href="../assets/icons/micro/hoopa.svg"><img src="../assets/icons/micro/hoopa.svg" width="24" height="24" alt="Hoopa micro"></a>
 
-[![环上的三枚红宝石与沙丘](../assets/banners/hoopa.png)](../assets/banners/hoopa.png)
+[![A ring with three red gems above the dunes](../assets/banners/hoopa.png)](../assets/banners/hoopa.png)
 
-远处的城市入夜，金环里仍是白昼。一枚环把两处不同的出口放进同一幅画，呼应不同 SSH 会话各自选择网络出口。圆章画胡帕，横幅只留下它的环和三颗宝石。
+Night falls over a distant city while daylight shines through the ring. The two destinations echo how separate SSH sessions can choose their own routes. The emblem depicts Hoopa. The banner uses its ring and three gems.
 
 ## [Azalea.nvim](https://github.com/poryatlas/azalea.nvim)
 
-<a href="../assets/icons/detail/azalea.svg"><img src="../assets/icons/detail/azalea.svg" width="112" height="112" alt="Azalea.nvim 详稿"></a> &nbsp; <a href="../assets/azalea.svg"><img src="../assets/azalea.svg" width="52" height="52" alt="Azalea.nvim 标准稿"></a> &nbsp; <a href="../assets/icons/micro/azalea.svg"><img src="../assets/icons/micro/azalea.svg" width="24" height="24" alt="Azalea.nvim 精简稿"></a>
+<a href="../assets/icons/detail/azalea.svg"><img src="../assets/icons/detail/azalea.svg" width="112" height="112" alt="Azalea.nvim detailed"></a> &nbsp; <a href="../assets/azalea.svg"><img src="../assets/azalea.svg" width="52" height="52" alt="Azalea.nvim standard"></a> &nbsp; <a href="../assets/icons/micro/azalea.svg"><img src="../assets/icons/micro/azalea.svg" width="24" height="24" alt="Azalea.nvim micro"></a>
 
-[![桧皮镇的呆呆兽之井](../assets/banners/azalea.png)](../assets/banners/azalea.png)
+[![Slowpoke Well in Azalea Town](../assets/banners/azalea.png)](../assets/banners/azalea.png)
 
-项目名取自桧皮镇。斜梯与井沿组成识别轮廓，杜鹃枝框住从井里探头的呆呆兽。朱印取五瓣花形。小图先保住耳朵、梯子和井口，花枝留给大图。
+The project takes its name from Azalea Town. A slanted ladder meets the lip of the well, framed by azalea branches. The seal is a five-petaled flower. Preserve the ears, ladder and opening in small sizes. Flowers can stay in the larger versions.
 
 ## [Devon.nvim](https://github.com/poryatlas/devon.nvim)
 
-<a href="../assets/icons/detail/devon.svg"><img src="../assets/icons/detail/devon.svg" width="112" height="112" alt="Devon.nvim 详稿"></a> &nbsp; <a href="../assets/devon.svg"><img src="../assets/devon.svg" width="52" height="52" alt="Devon.nvim 标准稿"></a> &nbsp; <a href="../assets/icons/micro/devon.svg"><img src="../assets/icons/micro/devon.svg" width="24" height="24" alt="Devon.nvim 精简稿"></a>
+<a href="../assets/icons/detail/devon.svg"><img src="../assets/icons/detail/devon.svg" width="112" height="112" alt="Devon.nvim detailed"></a> &nbsp; <a href="../assets/devon.svg"><img src="../assets/devon.svg" width="52" height="52" alt="Devon.nvim standard"></a> &nbsp; <a href="../assets/icons/micro/devon.svg"><img src="../assets/icons/micro/devon.svg" width="24" height="24" alt="Devon.nvim micro"></a>
 
-[![得文总部和屋顶上方的铁哑铃](../assets/banners/devon.png)](../assets/banners/devon.png)
+[![Beldum above Devon Corporation headquarters](../assets/banners/devon.png)](../assets/banners/devon.png)
 
-得文总部的窗格和体块呼应界面组件。铁哑铃浮在屋顶，红眼与楼下的旗帜相呼应。齿轮被简化成方印。缩小时合并楼层，别让窗格盖过红眼。
+The windows and blocks of the building echo UI components. Beldum floats above the roof, its red eye picking up the color of the flags. A gear forms the seal. Merge floors at small sizes so the windows leave the eye visible.
 
 ## [Sheba](https://github.com/poryatlas/sheba)
 
-<a href="../assets/icons/detail/sheba.svg"><img src="../assets/icons/detail/sheba.svg" width="112" height="112" alt="Sheba 详稿"></a> &nbsp; <a href="../assets/sheba.svg"><img src="../assets/sheba.svg" width="52" height="52" alt="Sheba 标准稿"></a> &nbsp; <a href="../assets/icons/micro/sheba.svg"><img src="../assets/icons/micro/sheba.svg" width="24" height="24" alt="Sheba 精简稿"></a>
+<a href="../assets/icons/detail/sheba.svg"><img src="../assets/icons/detail/sheba.svg" width="112" height="112" alt="Sheba detailed"></a> &nbsp; <a href="../assets/sheba.svg"><img src="../assets/sheba.svg" width="52" height="52" alt="Sheba standard"></a> &nbsp; <a href="../assets/icons/micro/sheba.svg"><img src="../assets/icons/micro/sheba.svg" width="24" height="24" alt="Sheba micro"></a>
 
-[![三道青光汇向夜色中的传送台，小卡比兽抱着终端，正要吞下齿轮](../assets/banners/sheba.png)](../assets/banners/sheba.png)
+[![Three beams of light converge on a platform where Munchlax holds a terminal and lifts a gear](../assets/banners/sheba.png)](../assets/banners/sheba.png)
 
-Sheba 集中管理不同编程助手的模型、插件和技能。三枚徽记分别用立方体、拼图和闪电来表示它们，沿着青光向传送台汇拢。台上的小卡比兽抱着终端，已经把一枚朱红齿轮送到嘴边。
+Sheba manages models, plugins and skills across coding assistants. A cube, a puzzle piece and a lightning bolt travel toward the platform on three beams of light. Munchlax holds a terminal and lifts a vermilion gear to its mouth.
 
-圆章用米白底。详稿和 52 px 标准稿都画半身近景，让小卡比兽的圆眼、两颗小牙和嘴边的朱红齿轮一眼可见。16–32 px 精简稿只留尖耳和笑脸。传送台与三道青光留在横幅里。方印用终端提示符。
+The detailed and standard emblems use a close crop on cream paper so the round eyes, little teeth and gear read at 52 px. The micro version keeps the ears and smile. The banner carries the platform and beams. The seal shows a terminal prompt.
 
-## 素材记录
+## Credits
 
-- 项目主图标取自这套圆章的标准稿。LapraShift 的乘龙与训练家剪影改绘自[该仓库的原始图标](https://github.com/poryatlas/laprashift/blob/main/apps/desktop/src-tauri/icon.svg)。其他圆章用 SVG 绘制。场景线索参考上面链接的各项目及其图标。
-- 图像生成工具参与了场景底图与玛修、芙芙的前景绘制。赤红、多边兽、乘龙与小卡比兽的独立前景用矢量路径制作。五张项目横幅的字标、印记为独立 SVG 轮廓。源稿包保留无字底图、分层素材与提示词。
-- 这些是个人项目的同人设计，含 Pokémon 和 Fate/Grand Order 元素。记录来源不表示获得原作授权，也不将第三方角色纳入代码许可。移用时在目标项目的[素材记录](templates/docs/credits.md)保留来源和改动。
+- The profile uses the standard emblems. Projects adopting the set can [choose by display size](PROJECT_GUIDE.md#choosing-variants-for-a-project). The Lapras and trainer silhouette adapts [LapraShift's original icon](https://github.com/poryatlas/laprashift/blob/bea0c82d1f70e498ccd68081ea307c903e2c1eea/apps/desktop/src-tauri/icon.svg). The other emblems were drawn in SVG. The linked projects and their logos informed the settings.
+- Image generation contributed scene backgrounds and the foreground with Mash and Fou. Red, Porygon, Lapras and Munchlax have separate vector foregrounds. The five banner wordmarks and seals use individual SVG outlines. The source bundle preserves unlettered backgrounds, layers and prompts.
+- This personal fan artwork includes elements from Pokémon and Fate/Grand Order. Credits do not imply authorization from the original creators. Third-party characters are outside the code license. When reusing artwork, document sources and changes using the [credits template](templates/docs/credits.md) or credit a single icon in the READMEs or design document.

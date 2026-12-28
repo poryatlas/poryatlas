@@ -1,27 +1,35 @@
-# 素材与致谢模板
+# Artwork credits template
 
-把代码块复制到新仓库的 `docs/credits.md`。替换 `{{…}}`，删除不适用的段落。文件路径相对于 `docs/`。有多份来源时逐项列出，授权不明的部分标为待确认。
+Projects choose their own art direction. A Pory Atlas listing requires a matching 52 px profile badge, which may be separate from the project logo. Other variants and project banners are optional. Record the origins of the assets you use, including custom designs.
+
+For a single icon, add a short credit to both READMEs or an existing design document. Pin the source link to the full commit. If reuse terms are unclear, say so.
+
+```markdown
+Icon by {{creator}}, adapted from [{{source artwork}}]({{permanent source link}}). {{Describe edits, export size, display width and why this version was chosen.}} {{Note reuse terms and any third-party characters or marks.}}
+```
+
+For multiple assets, copy the block into `docs/credits.md`. Adjust paths relative to `docs/` and remove rows that do not apply.
 
 ````markdown
-# {{项目名}} 素材与致谢
+# {{Project name}} artwork credits
 
-## 图标与横幅
+## Assets
 
-| 成品 | 作者与来源 | 修改记录 | 授权与署名 |
+| Asset | Creator and source | Use and changes | Terms and attribution |
 | --- | --- | --- | --- |
-| [图标]({{图标路径}}) | {{作者}} · [{{原稿或参考资料}}]({{固定链接或路径}}) | {{剪影、小尺寸简化等改动}} | {{条款、范围与署名}} |
-| [横幅](assets/banner.png) | {{作者}} · [{{原稿或参考资料}}]({{固定链接或路径}}) | {{构图、字标与合成等改动}} | {{条款、范围与署名}} |
+| [Icon]({{icon path}}) | {{Creator}} · [{{Original artwork}}]({{permanent link or path}}) | {{Variant, placement, export size, display width and edits}} | {{Terms, scope and attribution}} |
+| [Banner]({{banner path}}) | {{Creator}} · [{{Original artwork}}]({{permanent link or path}}) | {{Composition, lettering and edits}} | {{Terms, scope and attribution}} |
 
-{{说明项目名称、图标主体和横幅场景的联系。列出涉及的第三方角色、字体或标识及其出处。}}
+{{Explain how the artwork relates to the project. Identify third-party characters, fonts or marks and their sources.}}
 
-## 制作记录
+## Production notes
 
-- **素材与版本**　{{成品路径、日期、源文件或提交链接}}
-- **生成环节**　{{使用的工具、可确认的模型版本、生成的图层与输入参考}}
-- **提示词**　{{可公开的最终提示词或记录链接}}
-- **人工调整**　{{修改的部分、导出尺寸与复现方法}}
+- **Version** — {{Export path, date, editable source or commit link.}}
+- **Generation** — {{Tools, known model versions, generated layers and references used.}}
+- **Prompt** — {{Final prompt suitable for publication or a link to the record.}}
+- **Manual edits** — {{Changes, export dimensions and steps to reproduce the result.}}
 
-## 使用说明
+## Reuse
 
-{{列出可复用素材及具体条件。分别说明代码、美术原稿和第三方素材各自适用的许可，附原始条款链接。}}
+{{Identify which assets may be reused and under what conditions. Document code, original artwork and third-party material separately, with links to the relevant terms.}}
 ````

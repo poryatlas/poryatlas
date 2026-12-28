@@ -1,46 +1,37 @@
-# 新项目首页 · 简体中文
+# Project README · English
 
-把下方代码块的内容复制到新仓库根目录的 `README.md`。用[英文模板](README.en.md)配套建立 `README.en.md`，把项目横幅放在 `docs/assets/banner.png`。已有仓库可沿用自己的默认语言与文件名，记得同步调整链接。
+Copy the block into `README.md` at the project root. Save the [Simplified Chinese version](README.zh-CN.md) as `README.zh-CN.md`. See the [project layout](../PROJECT_STRUCTURE.md).
 
-替换所有 `{{…}}`，删去不适用的段落和链接。命令在两种语言中保持一致。图形应用可以改写成点击步骤。许可证链接指向实际文件，尚未选定时如实说明。
+Use real menu labels for a desktop app or a minimal call for a library. Keep the commands, versions and sign-in requirements aligned with the Chinese page. Remove irrelevant sections. Link the license file when available and [credit the artwork](docs/credits.md) if used.
 
 ````markdown
-![{{项目名与画面简述}}](docs/assets/banner.png)
+# {{Project name}}
 
-# {{项目名}}
+English · [简体中文](README.zh-CN.md)
 
-{{用一句话说明谁在什么场景下可以完成什么操作。}}
+{{Who can do what with this project, and what result should they expect?}} {{Current release or maturity.}}
 
-简体中文 · [English](README.en.md)
+## Quick start
 
-## 快速开始
+Tested on {{platforms and versions}}. Prepare {{dependencies, permissions, sign-in requirements and inputs}}.
 
-支持 {{已验证的平台与版本}}。开始前请准备 {{依赖、权限或输入文件}}。
-
-{{说明示例会改动什么，以及是否需要先备份。}}
+{{Identify files or settings this operation changes or replaces and how to back them up first.}}
 
 ```sh
-{{安装命令}}
-{{完成一个典型任务的最短命令}}
+{{Installation command}}
+{{Shortest command that performs one useful task}}
 ```
 
-{{描述运行后能看到的输出、界面变化或生成文件。}}
+{{Describe the expected result and how to verify it.}}
 
-## 限制与恢复
+## Limitations and recovery
 
-- {{已知限制、触发条件及影响}}
-- {{如何撤销示例中的改动，并确认已恢复}}
+- {{A known limitation and its impact.}}
+- {{How to undo the example and confirm the original state.}}
 
-## 开发与验证
+## Maintenance
 
-从仓库根目录运行以下命令。
+[Contributing and testing](CONTRIBUTING.md) · [Security reports](SECURITY.md) · [Design](docs/DESIGN.md) · [Roadmap](docs/ROADMAP.md)
 
-```sh
-{{准备开发环境的命令}}
-{{验证改动的命令}}
-```
-
-{{成功时应看到什么，哪些行为还要手动验证。}}
-
-[设计说明](docs/DESIGN.md) · [素材与致谢](docs/credits.md) · [{{许可证名称}}]({{LICENSE_PATH}})
+{{Code license status and scope.}}
 ````

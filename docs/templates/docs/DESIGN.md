@@ -1,29 +1,35 @@
-# 设计说明模板
+# Requirements and design template
 
-把代码块复制到新仓库的 `docs/DESIGN.md`。替换 `{{…}}`，按需删减。路径相对于 `docs/`。每次遇到影响用户或项目结构的重要取舍，可追加一条决策记录。
+Copy the block into `docs/DESIGN.md`. Small projects can keep requirements and acceptance criteria here. If you maintain a separate [product requirements document](PRD.md), link to the relevant requirements and criteria. Resolve relative paths from `docs/`. See the [project layout](../../PROJECT_STRUCTURE.md).
 
 ````markdown
-# {{项目名}} 设计说明
+# {{Project name}} design
 
-## 范围
+[Getting started](../README.md) · [Roadmap](ROADMAP.md)
 
-{{用户遇到了什么问题，怎样才算解决，哪些需求留给其他工具。}}
+## Scope and acceptance criteria
 
-## 工作流程
+{{Who encounters which problem, and under what conditions?}}
 
-{{选一次真实操作，从输入写到结果。标出关键模块、数据写入位置、失败时保留的状态。}}
+- **Supported behavior** — {{What can users do, and in which environments?}}
+- **Out of scope** — {{What is excluded, and why?}}
+- Given {{inputs and prerequisites}}, when {{action}}, expect {{observable output or state}}.
+- If {{a common failure occurs}}, {{describe what stays intact and how to recover}}.
 
-| 职责 | 实现入口 | 验证方式 |
+## From input to result
+
+{{Trace one real operation through the entry point and key modules. Identify where data is read or written and what happens if a step fails.}}
+
+| Responsibility | Implementation | Verification |
 | --- | --- | --- |
-| {{模块负责什么}} | [{{模块名}}]({{源码相对路径}}) | {{测试路径或复现步骤}} |
+| {{Module responsibility}} | {{Repository path or symbol}} | {{Test location or reproduction steps}} |
 
-## 设计决策
+## Design decisions
 
-### {{日期}} · {{用一句话概括选择}}
+### {{Date}} · {{A choice that affects future maintenance}}
 
-- **背景**　{{具体场景、可复现的问题与已知约束}}
-- **依据**　[{{问题记录、上游文档或实验结果}}]({{固定版本链接或仓库内路径}})
-- **选择**　{{采用的方案、考虑过的替代方案及取舍}}
-- **验证**　{{怎样复现结果，如何判断是否满足约束}}
-- **重新评估**　{{哪些条件变化后需要调整，如何迁移或回退}}
+- **Context** — {{Problem and constraints, with supporting documentation or experiment results.}}
+- **Trade-offs** — {{Options considered, chosen approach and costs.}}
+- **Impact** — {{Affected components, interfaces, existing data and compatibility.}}
+- **Review** — {{Verification steps and observations. Identify conditions for revisiting or reversing this decision.}}
 ````
