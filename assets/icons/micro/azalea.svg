@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="#102f4b" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Azalea.nvim · Slowpoke Well</title>
+<defs><clipPath id="azalea-field"><circle cx="128" cy="128" r="119"/></clipPath></defs>
+<circle cx="128" cy="128" r="126" fill="#fff1d5"/>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#102f4b" stroke-width="10"/>
+<g clip-path="url(#azalea-field)">
+<path d="M30 131Q118 73 226 131L219 187Q133 242 37 187Z" fill="#102f4b"/>
+<g transform="rotate(-14 90 108)">
+<path d="M76 56V144M111 56V144M77 79H110M77 113H110" fill="none" stroke="#fff1d5" stroke-width="18"/>
+<path d="M76 56V144M111 56V144M77 79H110M77 113H110" fill="none" stroke="#102f4b" stroke-width="11"/>
+</g>
+<circle cx="165" cy="113" r="41" fill="#fff1d5"/>
+<circle cx="138" cy="95" r="15" fill="#c34430" stroke="#fff1d5" stroke-width="8"/>
+<circle cx="192" cy="95" r="15" fill="#c34430" stroke="#fff1d5" stroke-width="8"/>
+<circle cx="165" cy="127" r="38" fill="#c34430"/>
+<ellipse cx="165" cy="142" rx="25" ry="15" fill="#fff1d5"/>
+<circle cx="153" cy="118" r="6" fill="#102f4b"/>
+<circle cx="177" cy="118" r="6" fill="#102f4b"/>
+<path d="M23 137Q128 184 231 137L229 154Q128 202 23 154Z" fill="#fff1d5"/>
+</g>
+
+<circle cx="128" cy="128" r="116" fill="none" stroke="#102f4b" stroke-width="5"/>
+</svg>

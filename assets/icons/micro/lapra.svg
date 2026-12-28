@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="#102f4b" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>LapraShift · Crossing</title>
+<defs><clipPath id="lapra-field"><circle cx="128" cy="128" r="119"/></clipPath></defs>
+<circle cx="128" cy="128" r="126" fill="#fff1d5"/>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#102f4b" stroke-width="10"/>
+<g clip-path="url(#lapra-field)">
+<circle cx="171" cy="86" r="45" fill="#c34430"/>
+<path d="M24 121L32 96 52 76 53 53 75 59Q92 48 115 61C159 43 162 107 128 106L117 139Q180 115 231 177L266 222H0L48 162Q66 151 72 125Z" fill="#102f4b"/>
+<path d="M108 82C123 46 159 82 129 92Q143 75 125 75Q110 83 128 96Q109 99 108 82ZM35 118L93 127 64 168 72 134Z" fill="#fff1d5"/>
+<path d="M2 159Q41 145 104 180C159 204 200 148 251 178L255 234H-1Z" fill="#fff1d5"/>
+<path d="M4 183Q46 165 100 196C170 224 189 168 255 197V254H0Z" fill="#102f4b"/>
+</g>
+
+<circle cx="128" cy="128" r="116" fill="none" stroke="#102f4b" stroke-width="5"/>
+</svg>

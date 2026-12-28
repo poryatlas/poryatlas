@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="#102f4b" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Sheba · Munchlax</title>
+<defs><clipPath id="sheba-field"><circle cx="128" cy="128" r="119"/></clipPath></defs>
+<circle cx="128" cy="128" r="126" fill="#fff1d5"/>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#102f4b" stroke-width="10"/>
+<g clip-path="url(#sheba-field)">
+<path d="M20 146Q20 102 59 81Q65 46 90 25Q112 37 125 61Q138 31 154 22Q184 47 189 79Q228 95 232 139Q230 182 180 194Q217 207 209 241H44Q44 215 70 192Q22 178 20 146Z" fill="#102f4b"/>
+<path d="M31 144Q127 163 223 139C217 200 47 214 31 144Z" fill="#fff1d5"/>
+<path d="M72 149Q122 154 185 145C181 211 79 211 72 149Z" fill="#102f4b"/>
+<path d="M83 164Q127 150 175 161C165 199 95 201 83 164Z" fill="#c34430"/>
+<path d="M87 182 104 164 108 195ZM148 195 152 164 170 181Z" fill="#fff1d5"/>
+<ellipse cx="96" cy="112" rx="19" ry="25" fill="#fff1d5"/>
+<ellipse cx="161" cy="108" rx="19" ry="25" fill="#fff1d5"/>
+<circle cx="98" cy="116" r="7" fill="#102f4b"/>
+<circle cx="161" cy="112" r="7" fill="#102f4b"/>
+<ellipse cx="129" cy="217" rx="21" ry="17" fill="#fff1d5"/>
+</g>
+
+<circle cx="128" cy="128" r="116" fill="none" stroke="#102f4b" stroke-width="5"/>
+</svg>

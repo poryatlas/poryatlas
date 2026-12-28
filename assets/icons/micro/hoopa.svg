@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="#102f4b" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Hoopa · Portal</title>
+<defs><clipPath id="hoopa-field"><circle cx="128" cy="128" r="119"/></clipPath></defs>
+<circle cx="128" cy="128" r="126" fill="#fff1d5"/>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#102f4b" stroke-width="10"/>
+<g clip-path="url(#hoopa-field)">
+<circle cx="128" cy="132" r="87" fill="none" stroke="#102f4b" stroke-width="17"/>
+<path d="M44 94Q43 24 101 30H155Q213 24 212 94L181 114 138 190H101Z" fill="#fff1d5"/>
+<ellipse cx="58" cy="110" rx="32" ry="15" fill="#102f4b" stroke="#fff1d5" stroke-width="7"/>
+<path d="M56 117Q27 82 66 42Q60 74 95 95L74 118Z" fill="#102f4b" stroke="#fff1d5" stroke-width="5"/>
+<g transform="translate(256 0) scale(-1 1)">
+<ellipse cx="58" cy="110" rx="32" ry="15" fill="#102f4b" stroke="#fff1d5" stroke-width="7"/>
+<path d="M56 117Q27 82 66 42Q60 74 95 95L74 118Z" fill="#102f4b" stroke="#fff1d5" stroke-width="5"/>
+</g>
+<path d="M127 50Q174 96 147 117L128 129 106 116Q85 95 122 78Q135 69 127 50Z" fill="#c34430"/>
+<path d="M60 123Q76 155 111 159 106 126 60 123ZM196 123Q180 155 145 159 150 126 196 123Z" fill="#102f4b"/>
+<circle cx="128" cy="216" r="15" fill="#c34430" stroke="#fff1d5" stroke-width="6"/>
+</g>
+
+<circle cx="128" cy="128" r="116" fill="none" stroke="#102f4b" stroke-width="5"/>
+</svg>
