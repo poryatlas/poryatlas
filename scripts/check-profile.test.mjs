@@ -158,3 +158,61 @@ test('两种语言的项目短名必须合规且一致，标准图标固定显�
   assert.match(result.stderr, /README\.zh-CN\.md .*52 × 52/)
   assert.match(result.stderr, /中英文第 1 项/)
 })
+
+function themedPage(other) {
+  return page(other).replace(/<img width="52"[^>]*>/, img =>
+    '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sample-night.svg">' + img + '</picture>')
+}
+
+test('深浅圆章属于同一项目，六个项目都应计入并检查', t => {
+  const { write, run } = fixture(t)
+  write('assets/sample-night.svg', svg)
+  const extra = Array.from({ length: 5 }, (_, i) => {
+    write(`assets/tool-${i}.svg`, svg.replace('Sample', 'Tool ' + i))
+    const url = 'https://github.com/poryatlas/tool-' + i
+    return `<p><a href="${url}"><img src="assets/tool-${i}.svg" alt="Tool ${i}" width="52" height="52"></a>
+      <strong><a href="${url}">Tool ${i}</a></strong></p>`
+  }).join('\n')
+  write('README.md', themedPage('README.zh-CN.md') + extra)
+  write('README.zh-CN.md', themedPage('README.md') + extra)
+  const result = run()
+  assert.equal(result.status, 0, result.stderr)
+  assert.match(result.stdout, /6 个项目.*6 枚标准图标、3 枚可选图标/)
+  // 移动带 picture 的项目，其他五项仍保持原有顺序。
+  write('README.zh-CN.md', themedPage('README.md').replace('<p>', extra + '\n  <p>'))
+  const moved = run()
+  assert.equal(moved.status, 1)
+  assert.match(moved.stderr, /中英文第 1 项.*顺序不一致/)
+  write('README.zh-CN.md', themedPage('README.md') + extra)
+  write('assets/sample-night.svg', svg.replace('Sample', 'Other'))
+  assert.match(run().stderr, /sample-night\.svg 的标题/)
+})
+
+test('带 picture 的条目仍检查链接、尺寸、替代文字和深色条件', t => {
+  const { write, run } = fixture(t)
+  const en = themedPage('README.zh-CN.md')
+  write('README.md', en.replace('width="52"', 'width="31"').replace('alt="Sample"', 'alt="Other"')
+    .replace('sample"><picture>', 'other"><picture>'))
+  write('README.zh-CN.md', themedPage('README.md').replace('dark)" srcset="assets/sample', 'light)" srcset="assets/sample'))
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /52 × 52/)
+  assert.match(result.stderr, /图标 alt/)
+  assert.match(result.stderr, /图标与标题/)
+  assert.match(result.stderr, /深色图标/)
+  assert.match(result.stderr, /无法读取 assets\/sample-night.svg/)
+})
+
+test('深色图不能与回退图重复，两个语言版本应使用相同图源', t => {
+  const { write, run } = fixture(t)
+  write('assets/sample-night.svg', svg)
+  write('README.md', themedPage('README.zh-CN.md'))
+  const zh = themedPage('README.md')
+  write('README.zh-CN.md', zh.replace('sample-night.svg', 'sample-2.svg'))
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /图标重复/)
+  assert.match(result.stderr, /中英文第 1 项/)
+  write('README.zh-CN.md', zh.replace(/<source [^>]*sample-night.svg">/, ''))
+  assert.match(run().stderr, /深色图标/)
+})

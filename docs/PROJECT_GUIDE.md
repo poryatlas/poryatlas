@@ -17,15 +17,15 @@ The profile and project repositories use English first and Simplified Chinese se
 1. **Choose a public repository.** Confirm that a signed-out reader can understand its purpose. Keep private names and screenshots out of the profile. Experimental projects can describe maturity and limits in their own README.
 2. **Choose a display name, repository path and asset key.** For example, `Azalea.nvim` uses `poryatlas/azalea.nvim` and the key `azalea`. Pick an unused key made of lowercase letters and digits with single hyphens between words.
 3. **Pick one recognizable feature.** Look for a shape, object or action associated with the tool or its existing logo. If designing a background, the [art brief](templates/ART.md) can help place it in a scene.
-4. **Make the profile emblem.** Save a standard SVG as `assets/<key>.svg`. Record the defining feature and source in the [catalog](ARTWORK.md). If supplied, put detailed and micro variants under `assets/icons/detail/<key>.svg` and `assets/icons/micro/<key>.svg`. Optional banners go in `assets/banners/<key>.png`. Link only the files provided.
+4. **Make the profile emblem.** Save a standard SVG as `assets/<key>.svg`. Record the defining feature and source in the [catalog](ARTWORK.md). If supplied, put detailed and micro variants under `assets/icons/detail/<key>.svg` and `assets/icons/micro/<key>.svg`. Store optional PNG banners in `assets/banners/<key>.png` or link to a fixed commit in the project's own art collection. Link only the files provided.
 5. **Add both entries.** Use the same position in [README.md](../README.md) and [README.zh-CN.md](../README.zh-CN.md). Group related projects together. Keep installation details in the project repository.
 6. **Verify before publishing.** Run the checks below and review both themes at small widths. Keep status changes in sync. On rename, update labels, links and alt text, retaining the asset key where possible. Before removing assets, check the catalog and other references.
 
 ### Website and release links
 
-When adding a tool to the [website](https://github.com/poryatlas/poryatlas.github.io), use the same repository path and asset key in its project list. Check the English and Chinese site links and the main-branch workflow links in both profile READMEs. The website builds the light and dark release images from public GitHub Releases. Keep the text link to the release archive usable when images are cached or unavailable. Verify the deployed URLs before linking them from the profile.
+When adding a tool to the [website](https://github.com/poryatlas/poryatlas.github.io), use the same repository path and asset key in its project list. Check the English and Chinese site links and the main-branch workflow links in both profile READMEs. Add a build link once a workflow runs on the default branch. Include a project in release listings after its first public, non-prerelease version. The website builds the light and dark release images from public GitHub Releases. Keep the text link to the release archive usable when images are cached or unavailable. Verify the deployed URLs before linking them from the profile.
 
-Keep the [activity chart](https://poryatlas.github.io/activity/) between the project list and recent releases. It counts non-merge commits by all authors on the five public `main` branches in profile order, using committer timestamps for the last 28 complete UTC days. The image links to 90 days of history. Check the localized links and both themes at wide and narrow widths. Put the width-only source first. Its SVG adapts to the theme internally, so GitHub can rewrite the separate dark-mode condition without changing the layout.
+Keep the [activity chart](https://poryatlas.github.io/activity/) between the project list and recent releases. It counts non-merge commits by all authors on each listed project's public `main` branch in profile order, using committer timestamps for the last 28 complete UTC days. The image links to 90 days of history. Check the localized links and both themes at wide and narrow widths. Put the width-only source first. Its SVG adapts to the theme internally, so GitHub can rewrite the separate dark-mode condition without changing the layout.
 
 For GitHub About and Topics, include proposed changes in the PR description for review. Keep the description within the supported use cases in the README and retain relevant existing topics. Repository settings are applied and verified separately after review.
 
@@ -39,7 +39,7 @@ The profile maintains the index, shared artwork and guidelines. Each repository 
 
 ## Profile entry
 
-Give each entry a name, primary language and one line about what it does. Distinguish similar tools with specific wording, such as per-app proxy settings versus per-session routing. Keep character dialogue and artwork lore out of the description.
+Give each entry a name, primary language and one line about what it does. During design, use `Design` in English and `设计中` in Chinese until the implementation has a primary language. Distinguish similar tools with specific wording, such as per-app proxy settings versus per-session routing. Keep character dialogue and artwork lore out of the description.
 
 Replace both repository links, both occurrences of the name, the asset key, language and description. Preserve the repository's capitalization and leave a blank line between paragraphs.
 
@@ -52,6 +52,8 @@ Replace both repository links, both occurrences of the name, the asset key, lang
 ```
 
 Use the same markup for the Chinese entry, replacing the description with `面向远程开发的 Neovim 配置`. Keep the order, links and icons identical.
+
+For an optional night emblem, wrap the 52 px image in a `<picture>` inside the repository link. Place a single `<source media="(prefers-color-scheme: dark)" srcset="assets/alola-moon.svg">` before the fallback image, as in [Alola](../README.md). Use both SVGs in both languages and keep a single project entry.
 
 ## Artwork
 
@@ -91,7 +93,7 @@ For desktop apps, check headers, windows, trays, system icons, installers and un
 
 These suggestions are for projects that want the ukiyo-e treatment. Reuse print textures, paper, indigo shadows and seals. Give each project a distinct setting, action and light source. Waves suit Lapras's crossing. Hoopa's ring connects two places.
 
-1. The profile catalog uses **3:1** PNGs, currently **2172 × 724**. Projects may choose other proportions for their own banners. Start with unlettered artwork. Keep the subject around 70–80% across and leave the 6–55% area quiet enough for a title.
+1. The profile catalog uses **3:1** artwork, currently **2172 × 724**. Projects may choose other proportions for their own banners. Start with unlettered artwork. Keep the subject around 70–80% across and leave the 6–55% area quiet enough for a title.
 2. Use a bold, slightly slanted sans serif on the left with a small vermilion seal. Start at about 6% of the width, with a baseline near 52% of the height. A seal about 9% of the height can carry a simplified project symbol. Preserve capitalization, spaces and suffixes such as `.nvim`. Outline the finished lettering.
 3. Use broad light and shadow with a few lines following the form. Try indigo `#102F4B`, sea blue `#427893`, blue gray `#92B4BD`, paper `#FFF1D5` and vermilion `#C34430`. Add a local color such as grass green. Use light lettering on dark grounds or indigo on paper.
 4. Check the subject's gaze, hands, props, posture and contact shadows. Watch for brims covering eyes, ears touching the frame or fingers crossing objects. Catch light on the silhouette with a narrow edge.

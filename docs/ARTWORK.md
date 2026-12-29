@@ -4,7 +4,7 @@
 
 [Project guide](PROJECT_GUIDE.md) · [Profile](../README.md) · [Art brief](templates/ART.md)
 
-Each profile entry needs one matching 52 px emblem. Projects can keep their own logos and explore new styles. The five examples below show detailed, standard and micro emblems from left to right. Detailed and micro variants and the 2172 × 724 project banners are optional. Click any image for the full artwork.
+Each profile entry needs one matching 52 px emblem. Projects can keep their own logos and explore new styles. When available, detailed, standard and micro emblems appear from left to right. Detailed and micro variants and the 2172 × 724 project banners are optional. Open an emblem or a scene link for the full artwork.
 
 ## Personal profile
 
@@ -47,6 +47,19 @@ The project takes its name from Azalea Town. A slanted ladder meets the lip of t
 
 The windows and blocks of the building echo UI components. Beldum floats above the roof, its red eye picking up the color of the flags. A gear forms the seal. Merge floors at small sizes so the windows leave the eye visible.
 
+## [Alola](https://github.com/poryatlas/alola)
+
+<a href="../assets/alola.svg"><img src="../assets/alola.svg" width="52" height="52" alt="Alola Sun standard"></a> &nbsp; <a href="../assets/icons/micro/alola.svg"><img src="../assets/icons/micro/alola.svg" width="24" height="24" alt="Alola Sun micro"></a> &nbsp; [Sun](https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-sun.webp)
+
+<a href="../assets/alola-moon.svg"><img src="../assets/alola-moon.svg" width="52" height="52" alt="Alola Moon standard"></a> &nbsp; <a href="../assets/icons/micro/alola-moon.svg"><img src="../assets/icons/micro/alola-moon.svg" width="24" height="24" alt="Alola Moon micro"></a> &nbsp; [Moon](https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-moon.webp)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-moon.webp">
+  <img src="https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-sun.webp" width="100%" alt="A dancer with a folding fan outside the dye studio overlooking the terraced valley">
+</picture>
+
+The five panels of the fan echo dye samples. Sun and Moon share the same ribs and pivot. The micro emblems keep the fan and sky disk. In the two scenes, one dancer lifts the fan and the other extends it across the valley. [Standard emblems and banner sources](https://github.com/poryatlas/alola/blob/49f011e2fcd25ead680ebcd796124073346e73c2/docs/credits.md)
+
 ## [Sheba](https://github.com/poryatlas/sheba)
 
 <a href="../assets/icons/detail/sheba.svg"><img src="../assets/icons/detail/sheba.svg" width="112" height="112" alt="Sheba detailed"></a> &nbsp; <a href="../assets/sheba.svg"><img src="../assets/sheba.svg" width="52" height="52" alt="Sheba standard"></a> &nbsp; <a href="../assets/icons/micro/sheba.svg"><img src="../assets/icons/micro/sheba.svg" width="24" height="24" alt="Sheba micro"></a>
@@ -60,5 +73,5 @@ The detailed and standard emblems use a close crop on cream paper so the round e
 ## Credits
 
 - The profile uses the standard emblems. Projects adopting the set can [choose by display size](PROJECT_GUIDE.md#choosing-variants-for-a-project). The Lapras and trainer silhouette adapts [LapraShift's original icon](https://github.com/poryatlas/laprashift/blob/bea0c82d1f70e498ccd68081ea307c903e2c1eea/apps/desktop/src-tauri/icon.svg). The other emblems were drawn in SVG. The linked projects and their logos informed the settings.
-- Image generation contributed scene backgrounds and the foreground with Mash and Fou. Red, Porygon, Lapras and Munchlax have separate vector foregrounds. The five banner wordmarks and seals use individual SVG outlines. The source bundle preserves unlettered backgrounds, layers and prompts.
+- Image generation contributed scene backgrounds and the foreground with Mash and Fou. Red, Porygon, Lapras and Munchlax have separate vector foregrounds. The project banner wordmarks and seals use individual SVG outlines. The source bundle preserves unlettered backgrounds, layers and prompts.
 - This personal fan artwork includes elements from Pokémon and Fate/Grand Order. Credits do not imply authorization from the original creators. Third-party characters are outside the code license. When reusing artwork, document sources and changes using the [credits template](templates/docs/credits.md) or credit a single icon in the READMEs or design document.

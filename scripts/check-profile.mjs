@@ -94,23 +94,35 @@ function checkPage(file, other) {
       attr(dark?.[0] ?? '', 'srcset').replace(/^\.\//, '') !== 'assets/night.png') errors.add(`${file} 缺少日景或月夜横幅`)
 
   const rows = []
+  const usedIcons = new Set()
   for (const [p] of text.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/gi)) {
-    if (/<picture\b/i.test(p)) continue
+    if (hero && p.includes(hero)) continue
     if (!/<img\b/i.test(p) && !/<strong>\s*<a\b/i.test(p)) continue
-    const [, link = '', img = ''] = p.match(/(<a\b[^>]*>)\s*(<img\b[^>]*>)\s*<\/a>/i) ?? []
+    const [, link = '', body = ''] = p.match(/(<a\b[^>]*>)\s*([\s\S]*?)\s*<\/a>/i) ?? []
     const [, heading = '', label = ''] = p.match(/<strong>\s*(<a\b[^>]*>)([^<]+)<\/a>/i) ?? []
     const name = label.trim(), url = attr(heading, 'href')
-    const icon = attr(img, 'src').replace(/^\.\//, '')
     const where = `${file} 第 ${rows.length + 1} 项 ${name}`
+    // 项目可以在同一个链接中提供一张深色图，始终检查回退 img。
+    const picture = body.match(/^<picture\b[^>]*>\s*(<source\b[^>]*>)\s*(<img\b[^>]*>)\s*<\/picture>$/i)
+    const img = picture?.[2] ?? body.match(/^<img\b[^>]*>$/i)?.[0] ?? ''
+    const icon = attr(img, 'src').replace(/^\.\//, '')
+    const darkIcon = picture ? attr(picture[1], 'srcset').replace(/^\.\//, '') : ''
+    if (/<picture\b/i.test(p) && (!picture || attr(picture[1], 'media') !== '(prefers-color-scheme: dark)' || !darkIcon)) {
+      errors.add(`${where} 应在回退图标前提供一个深色图标和对应的媒体条件`)
+    }
     if (!name || attr(img, 'alt') !== name) errors.add(`${where} 的图标 alt 与项目名不符`)
     if (!/^https:\/\/github\.com\/[\w-]+\/[\w.-]+\/?$/.test(url) || attr(link, 'href') !== url) {
       errors.add(`${where} 的图标与标题应链接到同一个 GitHub 仓库，注意大小写`)
     }
     if (attr(img, 'width') !== '52' || attr(img, 'height') !== '52') errors.add(`${where} 的图标应为 52 × 52`)
-    if (!/^assets\/[a-z0-9]+(?:-[a-z0-9]+)*\.svg$/.test(icon)) errors.add(`${where} 应引用 assets/<key>.svg，短名用小写字母、数字和连字符`)
-    else icons.set(icon, name)
-    if (rows.some(row => row.icon === icon || row.url === url)) errors.add(`${where} 的图标或仓库重复`)
-    rows.push({ name, url, icon })
+    for (const path of darkIcon ? [icon, darkIcon] : [icon]) {
+      if (!/^assets\/[a-z0-9]+(?:-[a-z0-9]+)*\.svg$/.test(path)) errors.add(`${where} 应引用 assets/<key>.svg，短名用小写字母、数字和连字符`)
+      else icons.set(path, name)
+      if (usedIcons.has(path)) errors.add(`${where} 的图标重复`)
+      usedIcons.add(path)
+    }
+    if (rows.some(row => row.url === url)) errors.add(`${where} 的仓库重复`)
+    rows.push({ name, url, icon, darkIcon })
   }
   if (!rows.length) errors.add(`${file} 未找到项目段落`)
   return rows
@@ -124,7 +136,7 @@ for (let i = 0; i < Math.max(zh.length, en.length); i++) {
   if (JSON.stringify(zh[i]) !== JSON.stringify(en[i])) errors.add(`中英文第 ${i + 1} 项的名称、仓库、图标或顺序不一致`)
 }
 const banners = ['assets/day.png', 'assets/night.png']
-let variants = 0
+let variants = icons.size - en.length
 for (const [icon, name] of icons) {
   checkIcon(icon, name)
   const key = basename(icon, '.svg')
@@ -141,4 +153,4 @@ for (const file of banners) checkPNG(file)
 if (errors.size) {
   for (const message of errors) console.error(`✗ ${message}`)
   process.exitCode = 1
-} else console.log(`检查通过，双语主页共 ${en.length} 个项目。已核对 ${icons.size} 枚标准图标、${variants} 枚可选图标、${banners.length} 张横幅及维护文档相对路径。`)
+} else console.log(`检查通过，双语主页共 ${en.length} 个项目。已核对 ${en.length} 枚标准图标、${variants} 枚可选图标、${banners.length} 张横幅及维护文档相对路径。`)
