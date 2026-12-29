@@ -21,6 +21,12 @@ The profile and project repositories use English first and Simplified Chinese se
 5. **Add both entries.** Use the same position in [README.md](../README.md) and [README.zh-CN.md](../README.zh-CN.md). Group related projects together. Keep installation details in the project repository.
 6. **Verify before publishing.** Run the checks below and review both themes at small widths. Keep status changes in sync. On rename, update labels, links and alt text, retaining the asset key where possible. Before removing assets, check the catalog and other references.
 
+### Website and release links
+
+When adding a tool to the [website](https://github.com/poryatlas/poryatlas.github.io), use the same repository path and asset key in its project list. Check the English and Chinese site links and the main-branch workflow links in both profile READMEs. The website builds the light and dark release images from public GitHub Releases. Keep the text link to the release archive usable when images are cached or unavailable. Verify the deployed URLs before linking them from the profile.
+
+For GitHub About and Topics, include proposed changes in the PR description for review. Keep the description within the supported use cases in the README and retain relevant existing topics. Repository settings are applied and verified separately after review.
+
 ## Repository layout
 
 The profile maintains the index, shared artwork and guidelines. Each repository documents its behavior, installation, code, tests and releases.

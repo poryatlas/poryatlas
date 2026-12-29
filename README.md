@@ -5,6 +5,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">中文</a> · <a href="https://poryatlas.github.io/">Site</a> · <a href="https://github.com/poryatlas?tab=repositories">Repos</a>
+</p>
+
 <p>
   <a href="https://github.com/poryatlas/laprashift"><img align="left" width="52" height="52" src="assets/lapra.svg" alt="LapraShift"></a>
   <strong><a href="https://github.com/poryatlas/laprashift">LapraShift</a></strong> &nbsp; <code>Rust</code><br>
@@ -32,12 +36,24 @@
 <p>
   <a href="https://github.com/poryatlas/sheba"><img align="left" width="52" height="52" src="assets/sheba.svg" alt="Sheba"></a>
   <strong><a href="https://github.com/poryatlas/sheba">Sheba</a></strong> &nbsp; <code>Python</code><br>
-  Configuration manager for Codex, Pi and other coding agents
+  Manage Codex and Pi settings
 </p>
 
-<p align="center">
-  <strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="https://github.com/poryatlas?tab=repositories">All repositories</a>
-</p>
+### [Recent releases](https://poryatlas.github.io/updates/)
+
+<a href="https://poryatlas.github.io/updates/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/recent-dark.svg">
+    <img src="https://poryatlas.github.io/recent-light.svg" width="380" alt="Latest versions and dates by project. Open the release archive for details.">
+  </picture>
+</a>
+
+<details>
+<summary>Builds on main</summary>
+
+[LapraShift](https://github.com/poryatlas/laprashift/actions/workflows/desktop.yml?query=branch%3Amain) · [Hoopa](https://github.com/poryatlas/Hoopa/actions/workflows/ci.yml?query=branch%3Amain) · [Azalea.nvim](https://github.com/poryatlas/azalea.nvim/actions/workflows/ci.yml?query=branch%3Amain) · [Devon.nvim](https://github.com/poryatlas/devon.nvim/actions/workflows/ci.yml?query=branch%3Amain) · [Sheba](https://github.com/poryatlas/sheba/actions/workflows/ci.yml?query=branch%3Amain)
+
+</details>
 
 <!-- LapraShift silhouette adapted from poryatlas/laprashift, apps/desktop/src-tauri/icon.svg. -->
 <!-- Maintenance notes in docs/PROJECT_GUIDE.md and artwork in docs/ARTWORK.md. -->
