@@ -5,16 +5,20 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="README.md">English</a> · <strong>中文</strong> · <a href="https://poryatlas.github.io/zh-CN/">网站</a> · <a href="https://github.com/poryatlas?tab=repositories">仓库</a>
+</p>
+
 <p>
   <a href="https://github.com/poryatlas/laprashift"><img align="left" width="52" height="52" src="assets/lapra.svg" alt="LapraShift"></a>
   <strong><a href="https://github.com/poryatlas/laprashift">LapraShift</a></strong> &nbsp; <code>Rust</code><br>
-  为桌面应用单独设置代理
+  为 Windows 应用单独设置代理
 </p>
 
 <p>
   <a href="https://github.com/poryatlas/Hoopa"><img align="left" width="52" height="52" src="assets/hoopa.svg" alt="Hoopa"></a>
   <strong><a href="https://github.com/poryatlas/Hoopa">Hoopa</a></strong> &nbsp; <code>Go</code><br>
-  按 SSH 会话选择网络出口
+  按 SSH 会话选择出口
 </p>
 
 <p>
@@ -32,12 +36,24 @@
 <p>
   <a href="https://github.com/poryatlas/sheba"><img align="left" width="52" height="52" src="assets/sheba.svg" alt="Sheba"></a>
   <strong><a href="https://github.com/poryatlas/sheba">Sheba</a></strong> &nbsp; <code>Python</code><br>
-  集中管理 Codex、Pi 等工具的配置
+  管理 Codex 和 Pi 的配置
 </p>
 
-<p align="center">
-  <a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="https://github.com/poryatlas?tab=repositories">全部仓库</a>
-</p>
+### [最近发布](https://poryatlas.github.io/zh-CN/updates/)
+
+<a href="https://poryatlas.github.io/zh-CN/updates/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/zh-CN/recent-dark.svg">
+    <img src="https://poryatlas.github.io/zh-CN/recent-light.svg" width="380" alt="各项目最新正式版本和日期，点击查看版本记录。">
+  </picture>
+</a>
+
+<details>
+<summary>主分支构建</summary>
+
+[LapraShift](https://github.com/poryatlas/laprashift/actions/workflows/desktop.yml?query=branch%3Amain) · [Hoopa](https://github.com/poryatlas/Hoopa/actions/workflows/ci.yml?query=branch%3Amain) · [Azalea.nvim](https://github.com/poryatlas/azalea.nvim/actions/workflows/ci.yml?query=branch%3Amain) · [Devon.nvim](https://github.com/poryatlas/devon.nvim/actions/workflows/ci.yml?query=branch%3Amain) · [Sheba](https://github.com/poryatlas/sheba/actions/workflows/ci.yml?query=branch%3Amain)
+
+</details>
 
 <!-- LapraShift silhouette adapted from poryatlas/laprashift, apps/desktop/src-tauri/icon.svg. -->
 <!-- 维护入口见 docs/PROJECT_GUIDE.zh-CN.md，项目图录见 docs/ARTWORK.zh-CN.md。 -->
