@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="#102f4b" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Alola · Moonlit fan above the valley</title>
+<defs><clipPath id="alola-moon"><circle cx="128" cy="128" r="118"/></clipPath></defs>
+<circle cx="128" cy="128" r="126" fill="#fff1d5"/>
+<circle cx="128" cy="128" r="121" fill="#153c5d" stroke="#102f4b" stroke-width="6"/>
+<g clip-path="url(#alola-moon)">
+<circle cx="178" cy="50" r="23" fill="#fff1d5"/>
+
+</g>
+<g id="open-fan">
+<path d="M28.4 170.5 A108 108 0 0 1 213 119.3L134.1 192.9 A0.1 0.1 0 0 0 133.9 193Z" fill="#fff1d5" stroke="#fff1d5" stroke-width="13"/>
+<path d="M28.4 170.5 A108 108 0 0 1 213 119.3L134.1 192.9 A0.1 0.1 0 0 0 133.9 193Z" fill="#fff1d5"/>
+<path d="M28.4 170.5 A108 108 0 0 1 47.7 128L110 174.9 A30 30 0 0 0 104.7 186.8Z" fill="#f6a19a"/>
+<path d="M47.7 128 A108 108 0 0 1 83.3 97.6L119.9 166.5 A30 30 0 0 0 110 174.9Z" fill="#c4abdf"/>
+<path d="M83.3 97.6 A108 108 0 0 1 128.3 85.1L132.4 163 A30 30 0 0 0 119.9 166.5Z" fill="#ffcf75"/>
+<path d="M128.3 85.1 A108 108 0 0 1 174.5 92.9L145.2 165.2 A30 30 0 0 0 132.4 163Z" fill="#75d6be"/>
+<path d="M174.5 92.9 A108 108 0 0 1 213 119.3L155.9 172.5 A30 30 0 0 0 145.2 165.2Z" fill="#88bbf4"/>
+<path d="M28.4 170.5 A108 108 0 0 1 213 119.3L155.9 172.5 A30 30 0 0 0 104.7 186.8Z" stroke="#0a2037" fill="none" stroke-width="7"/>
+<path d="M134 193L28.4 170.5" stroke="#0a2037" stroke-width="8"/>
+<path d="M134 193L47.7 128" stroke="#0a2037" stroke-width="6"/>
+<path d="M134 193L83.3 97.6" stroke="#0a2037" stroke-width="6"/>
+<path d="M134 193L128.3 85.1" stroke="#0a2037" stroke-width="6"/>
+<path d="M134 193L174.5 92.9" stroke="#0a2037" stroke-width="6"/>
+<path d="M134 193L213 119.3" stroke="#0a2037" stroke-width="8"/>
+</g>
+
+<circle cx="134" cy="193" r="12" fill="#fff1d5" stroke="#0a2037" stroke-width="5"/>
+</svg>

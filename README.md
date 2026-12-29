@@ -34,6 +34,12 @@
 </p>
 
 <p>
+  <a href="https://github.com/poryatlas/alola"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/alola-moon.svg"><img align="left" width="52" height="52" src="assets/alola.svg" alt="Alola"></picture></a>
+  <strong><a href="https://github.com/poryatlas/alola">Alola</a></strong> &nbsp; <code>Design</code><br>
+  Sun and Moon palettes for Neovim, T3 Code and Pi
+</p>
+
+<p>
   <a href="https://github.com/poryatlas/sheba"><img align="left" width="52" height="52" src="assets/sheba.svg" alt="Sheba"></a>
   <strong><a href="https://github.com/poryatlas/sheba">Sheba</a></strong> &nbsp; <code>Python</code><br>
   Manage Codex and Pi settings
@@ -43,7 +49,7 @@
   <picture>
     <source media="(max-width: 570px)" srcset="https://poryatlas.github.io/activity-small.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/activity-dark.svg">
-    <img src="https://poryatlas.github.io/activity-light.svg" width="100%" alt="Daily commits to five projects’ main branches over 28 days, excluding merges. View commit history.">
+    <img src="https://poryatlas.github.io/activity-light.svg" width="100%" alt="Daily commits to the listed projects’ main branches over 28 days, excluding merges. View commit history.">
   </picture>
 </a>
 

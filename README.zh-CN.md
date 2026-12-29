@@ -34,6 +34,12 @@
 </p>
 
 <p>
+  <a href="https://github.com/poryatlas/alola"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/alola-moon.svg"><img align="left" width="52" height="52" src="assets/alola.svg" alt="Alola"></picture></a>
+  <strong><a href="https://github.com/poryatlas/alola">Alola</a></strong> &nbsp; <code>设计中</code><br>
+  Neovim、T3 Code、Pi 的日月配色
+</p>
+
+<p>
   <a href="https://github.com/poryatlas/sheba"><img align="left" width="52" height="52" src="assets/sheba.svg" alt="Sheba"></a>
   <strong><a href="https://github.com/poryatlas/sheba">Sheba</a></strong> &nbsp; <code>Python</code><br>
   管理 Codex 和 Pi 的配置
@@ -43,7 +49,7 @@
   <picture>
     <source media="(max-width: 570px)" srcset="https://poryatlas.github.io/zh-CN/activity-small.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/zh-CN/activity-dark.svg">
-    <img src="https://poryatlas.github.io/zh-CN/activity-light.svg" width="100%" alt="五个项目近 28 天的主分支提交量与每日分布，不含合并提交。点击查看提交记录。">
+    <img src="https://poryatlas.github.io/zh-CN/activity-light.svg" width="100%" alt="各项目近 28 天的主分支提交量与每日分布，不含合并提交。点击查看提交记录。">
   </picture>
 </a>
 

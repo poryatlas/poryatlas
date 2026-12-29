@@ -4,7 +4,7 @@
 
 [回到项目指南](PROJECT_GUIDE.zh-CN.md) · [主页](../README.zh-CN.md) · [新图设计任务单](templates/ART.md)
 
-个人主页每个条目只需一枚与系列风格一致的 52 px 标准圆章。项目本身可以使用独立图标和全新美术风格。下列五项从左到右展示详稿、标准稿和精简稿。详稿、精简稿与 2172 × 724 的项目横幅均为可选素材。点击图片查看原图。
+个人主页每个条目只需一枚与系列风格一致的 52 px 标准圆章。项目本身可以使用独立图标和全新美术风格。各项目从左到右依次展示已有的详稿、标准稿和精简稿。详稿、精简稿与 2172 × 724 的项目横幅均为可选素材。点击圆章或场景链接查看原图。
 
 ## 个人主页
 
@@ -47,6 +47,19 @@
 
 得文总部的窗格和体块呼应界面组件。铁哑铃浮在屋顶，红眼与楼下的旗帜相呼应。齿轮被简化成方印。缩小时合并楼层，别让窗格盖过红眼。
 
+## [Alola](https://github.com/poryatlas/alola)
+
+<a href="../assets/alola.svg"><img src="../assets/alola.svg" width="52" height="52" alt="Alola 日景标准稿"></a> &nbsp; <a href="../assets/icons/micro/alola.svg"><img src="../assets/icons/micro/alola.svg" width="24" height="24" alt="Alola 日景精简稿"></a> &nbsp; [日景](https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-sun.webp)
+
+<a href="../assets/alola-moon.svg"><img src="../assets/alola-moon.svg" width="52" height="52" alt="Alola 月夜标准稿"></a> &nbsp; <a href="../assets/icons/micro/alola-moon.svg"><img src="../assets/icons/micro/alola-moon.svg" width="24" height="24" alt="Alola 月夜精简稿"></a> &nbsp; [月夜](https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-moon.webp)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-moon.webp">
+  <img src="https://raw.githubusercontent.com/poryatlas/alola/49f011e2fcd25ead680ebcd796124073346e73c2/assets/banner-sun.webp" width="100%" alt="染坊外的舞者手持折扇，俯瞰梯田与火山">
+</picture>
+
+折扇的五片扇面取自染坊的色样。日景和月夜共用扇骨与扇轴，精简稿只保留扇面和日月。两位舞者在同一间染坊前接续起舞，一人举扇，一人平展。[标准圆章与横幅来源](https://github.com/poryatlas/alola/blob/49f011e2fcd25ead680ebcd796124073346e73c2/docs/credits.md)
+
 ## [Sheba](https://github.com/poryatlas/sheba)
 
 <a href="../assets/icons/detail/sheba.svg"><img src="../assets/icons/detail/sheba.svg" width="112" height="112" alt="Sheba 详稿"></a> &nbsp; <a href="../assets/sheba.svg"><img src="../assets/sheba.svg" width="52" height="52" alt="Sheba 标准稿"></a> &nbsp; <a href="../assets/icons/micro/sheba.svg"><img src="../assets/icons/micro/sheba.svg" width="24" height="24" alt="Sheba 精简稿"></a>
@@ -60,5 +73,5 @@ Sheba 集中管理不同编程助手的模型、插件和技能。三枚徽记�
 ## 素材记录
 
 - 个人主页列表使用标准稿，采用系列图标的项目按[实际显示尺寸](PROJECT_GUIDE.zh-CN.md#项目选稿建议)选稿。LapraShift 的乘龙与训练家剪影改绘自[该仓库的原始图标](https://github.com/poryatlas/laprashift/blob/bea0c82d1f70e498ccd68081ea307c903e2c1eea/apps/desktop/src-tauri/icon.svg)。其他圆章用 SVG 绘制。场景线索参考上面链接的各项目及其图标。
-- 图像生成工具参与了场景底图与玛修、芙芙的前景绘制。赤红、多边兽、乘龙与小卡比兽的独立前景用矢量路径制作。五张项目横幅的字标、印记为独立 SVG 轮廓。源稿包保留无字底图、分层素材与提示词。
+- 图像生成工具参与了场景底图与玛修、芙芙的前景绘制。赤红、多边兽、乘龙与小卡比兽的独立前景用矢量路径制作。项目横幅的字标、印记为独立 SVG 轮廓。源稿包保留无字底图、分层素材与提示词。
 - 这些是个人项目的同人设计，含 Pokémon 和 Fate/Grand Order 元素。记录来源不表示获得原作授权，也不将第三方角色纳入代码许可。移用时按[素材记录](templates/docs/credits.md)保留来源和改动。单枚图标可以写在 README 或设计文档中。
