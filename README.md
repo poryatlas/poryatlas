@@ -39,6 +39,14 @@
   Manage Codex and Pi settings
 </p>
 
+<a href="https://poryatlas.github.io/activity/">
+  <picture>
+    <source media="(max-width: 570px)" srcset="https://poryatlas.github.io/activity-small.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/activity-dark.svg">
+    <img src="https://poryatlas.github.io/activity-light.svg" width="100%" alt="Daily commits to five projects’ main branches over 28 days, excluding merges. View commit history.">
+  </picture>
+</a>
+
 ### [Recent releases](https://poryatlas.github.io/updates/)
 
 <a href="https://poryatlas.github.io/updates/">

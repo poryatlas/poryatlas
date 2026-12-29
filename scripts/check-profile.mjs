@@ -63,9 +63,29 @@ function checkIcon(file, name) {
   }
 }
 
+function checkActivity(file, text) {
+  const site = 'https://poryatlas.github.io/' + (file === 'README.md' ? '' : 'zh-CN/')
+  const charts = [...text.matchAll(/(<a\b[^>]*>)\s*<picture\b[^>]*>([\s\S]*?)<\/picture>\s*<\/a>/gi)]
+    .filter(([, link]) => attr(link, 'href') === site + 'activity/')
+  if (charts.length !== 1) return errors.add(`${file} 应有一幅链接到 ${site}activity/ 的项目动态图`)
+  const picture = charts[0][2]
+  const img = picture.match(/<img\b[^>]*>/i)?.[0] ?? ''
+  if (attr(img, 'src') !== site + 'activity-light.svg' || attr(img, 'width') !== '100%' || !attr(img, 'alt').trim()) {
+    errors.add(`${file} 项目动态图应提供全宽日景和替代文字`)
+  }
+  // GitHub 会改写深色条件。先按宽度选取自适应配色的窄屏图，再为宽屏选择主题。
+  const sources = picture.match(/<source\b[^>]*>/gi) ?? []
+  const variants = [['(max-width: 570px)', 'small'], ['(prefers-color-scheme: dark)', 'dark']]
+  if (sources.length !== variants.length || variants.some(([media, key], i) =>
+    attr(sources[i], 'media') !== media || attr(sources[i], 'srcset') !== site + 'activity-' + key + '.svg')) {
+    errors.add(`${file} 项目动态图的主题、尺寸、语言或图片顺序有误`)
+  }
+}
+
 // 只解析主页约定的 HTML 项目段落。忽略示例和注释，允许更改简介、语言标签和属性顺序。
 function checkPage(file, other) {
   const { text, urls } = checkMarkdown(file)
+  checkActivity(file, text)
   if (!urls.includes(other)) errors.add(`${file} 缺少指向 ${other} 的语言切换链接`)
   const hero = text.match(/<picture\b[^>]*>[\s\S]*?<\/picture>/i)?.[0] ?? ''
   const dark = [...hero.matchAll(/<source\b[^>]*>/gi)].find(m => /prefers-color-scheme:\s*dark/i.test(m[0]))

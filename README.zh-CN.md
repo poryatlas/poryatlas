@@ -39,6 +39,14 @@
   管理 Codex 和 Pi 的配置
 </p>
 
+<a href="https://poryatlas.github.io/zh-CN/activity/">
+  <picture>
+    <source media="(max-width: 570px)" srcset="https://poryatlas.github.io/zh-CN/activity-small.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://poryatlas.github.io/zh-CN/activity-dark.svg">
+    <img src="https://poryatlas.github.io/zh-CN/activity-light.svg" width="100%" alt="五个项目近 28 天的主分支提交量与每日分布，不含合并提交。点击查看提交记录。">
+  </picture>
+</a>
+
 ### [最近发布](https://poryatlas.github.io/zh-CN/updates/)
 
 <a href="https://poryatlas.github.io/zh-CN/updates/">

@@ -13,6 +13,8 @@
 
 两幅都在左侧排字，使用同一枚星与浪的朱印。日景用草坡和树荫表现旅途中的停顿，月夜用窗台和灯光表现室内的安静。赤红的帽檐留出看向球的空间，玛修的双手托住芙芙。小屏时先看动作是否连贯，再看配件。
 
+个人站的 [SVG 绘图脚本](https://github.com/poryatlas/poryatlas.github.io/blob/main/scripts/activity-chart.mjs)绘制项目动态图。前景山脊的起伏表示每日提交总量，下方各项目的圆点与山脊共用日期轴。窄屏版放大项目名与数字，保留各行的顺序。
+
 ## [LapraShift](https://github.com/poryatlas/laprashift)
 
 <a href="../assets/icons/detail/lapra.svg"><img src="../assets/icons/detail/lapra.svg" width="112" height="112" alt="LapraShift 详稿"></a> &nbsp; <a href="../assets/lapra.svg"><img src="../assets/lapra.svg" width="52" height="52" alt="LapraShift 标准稿"></a> &nbsp; <a href="../assets/icons/micro/lapra.svg"><img src="../assets/icons/micro/lapra.svg" width="24" height="24" alt="LapraShift 精简稿"></a>
