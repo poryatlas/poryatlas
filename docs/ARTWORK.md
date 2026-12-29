@@ -13,6 +13,8 @@ Each profile entry needs one matching 52 px emblem. Projects can keep their own 
 
 Both scenes use lettering on the left and the same star-and-wave seal. Grass and shade suggest a pause on a journey. The window and lamps give the night scene a quieter setting. Red's cap leaves a clear line of sight to the ball. Both of Mash's hands support Fou. Review the gesture first at phone width.
 
+The website’s [SVG renderer](https://github.com/poryatlas/poryatlas.github.io/blob/main/scripts/activity-chart.mjs) draws the project activity chart. The foreground ridge tracks daily commit totals. Each row of dots shares the ridge’s date axis. The narrow version enlarges labels and counts while keeping the same project order.
+
 ## [LapraShift](https://github.com/poryatlas/laprashift)
 
 <a href="../assets/icons/detail/lapra.svg"><img src="../assets/icons/detail/lapra.svg" width="112" height="112" alt="LapraShift detailed"></a> &nbsp; <a href="../assets/lapra.svg"><img src="../assets/lapra.svg" width="52" height="52" alt="LapraShift standard"></a> &nbsp; <a href="../assets/icons/micro/lapra.svg"><img src="../assets/icons/micro/lapra.svg" width="24" height="24" alt="LapraShift micro"></a>

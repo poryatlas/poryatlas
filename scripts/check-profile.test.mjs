@@ -6,6 +6,11 @@ import { dirname, join } from 'node:path'
 import test from 'node:test'
 
 const svg = '<svg viewBox="0 0 256 256"><title>Sample · Example</title></svg>'
+const activity = site => `<a href="${site}activity/"><picture>
+    <source media="(max-width: 570px)" srcset="${site}activity-small.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="${site}activity-dark.svg">
+    <img src="${site}activity-light.svg" width="100%" alt="Commit history">
+  </picture></a>`
 const page = (other, key = 'sample-2') => `
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
@@ -15,6 +20,7 @@ const page = (other, key = 'sample-2') => `
     <a href="https://github.com/poryatlas/sample"><img width="52" height="52" src="assets/${key}.svg" alt="Sample"></a>
     <strong><a href="https://github.com/poryatlas/sample">Sample</a></strong>
   </p>
+  ${activity('https://poryatlas.github.io/' + (other === 'README.md' ? 'zh-CN/' : ''))}
   [Switch language](./${other})
 `
 
@@ -99,6 +105,23 @@ test('英文主页与简体中文页必须互链，旧入口不能代替中文�
   assert.equal(result.status, 1)
   assert.match(result.stderr, /README\.md 缺少指向 README\.zh-CN\.md 的语言切换链接/)
   assert.match(result.stderr, /README\.zh-CN\.md 缺少指向 README\.md 的语言切换链接/)
+})
+
+test('项目动态图检查语言入口、窄屏主题优先级和回退图片', t => {
+  const { write, run } = fixture(t)
+  const en = page('README.zh-CN.md'), zh = page('README.md')
+  write('README.zh-CN.md', zh.replace('zh-CN/activity/', 'activity/'))
+  write('README.md', en.replace(/(<source media="\(max-width: 570px\)".*>)\s*(<source .*?>)/, '$2\n$1'))
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /README\.zh-CN\.md .*zh-CN\/activity\//)
+  assert.match(result.stderr, /README\.md .*图片顺序/)
+  write('README.md', en.replace('alt="Commit history"', 'alt=""'))
+  write('README.zh-CN.md', zh.replace('zh-CN/activity-dark.svg', 'activity-dark.svg'))
+  const fallback = run()
+  assert.equal(fallback.status, 1)
+  assert.match(fallback.stderr, /README\.md .*替代文字/)
+  assert.match(fallback.stderr, /README\.zh-CN\.md .*图片顺序/)
 })
 
 test('只有标准图标也能收录，未提供的可选素材不计入检查结果', t => {

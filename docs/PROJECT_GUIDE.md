@@ -25,6 +25,8 @@ The profile and project repositories use English first and Simplified Chinese se
 
 When adding a tool to the [website](https://github.com/poryatlas/poryatlas.github.io), use the same repository path and asset key in its project list. Check the English and Chinese site links and the main-branch workflow links in both profile READMEs. The website builds the light and dark release images from public GitHub Releases. Keep the text link to the release archive usable when images are cached or unavailable. Verify the deployed URLs before linking them from the profile.
 
+Keep the [activity chart](https://poryatlas.github.io/activity/) between the project list and recent releases. It counts non-merge commits by all authors on the five public `main` branches in profile order, using committer timestamps for the last 28 complete UTC days. The image links to 90 days of history. Check the localized links and both themes at wide and narrow widths. Put the width-only source first. Its SVG adapts to the theme internally, so GitHub can rewrite the separate dark-mode condition without changing the layout.
+
 For GitHub About and Topics, include proposed changes in the PR description for review. Keep the description within the supported use cases in the README and retain relevant existing topics. Repository settings are applied and verified separately after review.
 
 ## Repository layout
@@ -106,7 +108,7 @@ node scripts/check-profile.mjs
 node --test scripts/*.test.mjs
 ```
 
-The [profile check](../scripts/check-profile.mjs) compares names, links, order and 52 px dimensions. It checks standard SVG titles, canvases and external references, both profile banners and relative paths in maintenance documents. It validates extra SVGs and 3:1 catalog banners when present. Run the tests after editing templates, tools or entry markup.
+The [profile check](../scripts/check-profile.mjs) compares names, links, order and 52 px dimensions. It checks standard SVG titles, canvases and external references, both profile banners, localized activity links and image variants, and relative paths in maintenance documents. It validates extra SVGs and 3:1 catalog banners when present. Run the tests after editing templates, tools or entry markup.
 
 ### Check a project
 
